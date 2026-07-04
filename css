@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EMI / EMC Engineering Toolkit</title>
+
+    <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/theme.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5126098800974847"
+     crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="background">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- Navigation -->
+    <header>
+
+        <div class="logo">
+
+            <span class="logo-icon">⚡</span>
+
+            <span>EMI / EMC Engineering Toolkit</span>
+
+        </div>
+
+        <nav>
+
+<!--==================================
+Upcoming
+
+            <a href="#">Home</a>
+
+            <a href="pages/calculators.html">Calculators</a>
+
+            <a href="pages/instruments.html">Instruments</a>
+===================================-->
+
+
+
+            <a href="pages/about.html">About</a>
+
+        </nav>
+
+
+
+    </header>
+
+    <!-- Hero -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+
+                Professional EMI / EMC Engineering Toolkit
+
+            </h1>
+
+            <p>
+
+                Automotive • Commercial • Aerospace • Military
+
+            </p>
+
+            <a href="pages/calculators.html" class="start-btn">
+
+                Start Exploring →
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Features -->
+
+    <section class="features">
+
+        <div class="feature">
+
+            <h2>Engineering Calculators</h2>
+
+            <p>
+
+                Frequency, Voltage, Current, Power,
+                dB, VSWR, Magnetic Field,
+                Wavelength and more.
+
+            </p>
+
+        </div>
+
+        <div class="feature">
+
+            <h2>Professional Instruments</h2>
+
+            <p>
+
+                Oscilloscope, EMI Receiver,
+                LISN, Signal Generator,
+                Current Probe and Antenna.
+
+            </p>
+
+        </div>
+
+        <div class="feature">
+
+            <h2>Modern Interface</h2>
+
+            <p>
+
+                Designed for EMI / EMC Engineers
+                with a clean engineering dashboard.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        © 2026
+
+        <strong>
+
+            Abinash Ponraman
+
+        </strong>
+
+        | EMI / EMC Engineering Toolkit
+
+    </footer>
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
